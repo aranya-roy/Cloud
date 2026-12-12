@@ -1,0 +1,7 @@
+mysql2
+bcrypt
+jsonwebtoken
+fs
+express-rate-limit
+multer
+dotenv
